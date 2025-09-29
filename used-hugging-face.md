@@ -17,7 +17,7 @@ Real-Time Analysis (Python/JavaScript): Delivers immediate visual feedback, disp
 
 System Audit & Tracking (File/Database Integration): Maintains an auditable record of all classified assets and usage logs, accessible for operational oversight.
 
-**Model Weight Management (Hugging Face Auto-Download): Integrated feature to automatically fetch and update the latest model weights, ensuring the system uses the most recent training data. This mechanism leverages the Hugging Face Model Hub as an external storage solution for large YOLOv5 weight files, which prevents large binary files from cluttering the main Git repository history and simplifies model version control.**
+`**Model Weight Management (Hugging Face Auto-Download): Integrated feature to automatically fetch and update the latest model weights, ensuring the system uses the most recent training data. This mechanism leverages the Hugging Face Model Hub as an external storage solution for large YOLOv5 weight files, which prevents large binary files from cluttering the main Git repository history and simplifies model version control.**`
 
 3. Getting Started
 The recommended path for new users and contributors:
