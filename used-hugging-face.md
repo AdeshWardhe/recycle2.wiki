@@ -2,7 +2,7 @@
 1. Project Abstract and Purpose
 The E-Waste Management and Classification System (Project Recycle2) is engineered to address the critical challenge of electronic waste (e-waste) disposal by integrating robust machine learning capabilities with an accessible web interface.
 
-The primary objective is to facilitate the accurate classification and responsible segregation of e-waste materials, thereby optimizing recycling streams and minimizing envir************onmental impact. Project Recycle2 serves as a comprehensive tool for both operational management and environmental advocacy within the circular economy framework.
+The primary objective is to facilitate the accurate classification and responsible segregation of e-waste materials, thereby optimizing recycling streams and minimizing environmental impact. Project Recycle2 serves as a comprehensive tool for both operational management and environmental advocacy within the circular economy framework.
 
 2. Core System Capabilities
 The application is structured as a full-stack solution, leveraging a Python backend for computational tasks and a lightweight web framework for user interaction.
